@@ -1,14 +1,19 @@
 ## msfVenom and reverse shell concepts
-Msfvenom – allows users to generate payloads to be used for exploits	
-•	Various formats (PHP, exe, elf, dll, etc)
-•	Various target systems (Windows, Linux, Android, etc)
-Reverse shell – executed on a target machine, which sends back a connection to LHOST and LPORT (the listening (attacking / local) machine)
-•	Allows for communication back to attack machine
-<hr>
-TryHackMe Room details: 
+<ul>
+  <li>Msfvenom – allows users to generate payloads to be used for exploits</li>
+  <ul>
+    <li>Various formats (PHP, exe, elf, dll, etc)</li>
+    <li>Various target systems (Windows, Linux, Android, etc)</li>
+  </ul>
+  <li>Reverse shell – executed on a target machine, which sends back a connection to LHOST and LPORT (the listening (attacking / local) machine)</li>
+  <ul>
+    <li>Allows for communication back to attack machine</li>
+  </ul>
+</ul>
+<br>
+<h2>TryHackMe Room details</h2>
 Target machine – Linux (64-bit) system
-<br></br>
-
+<br>
 <h2>Section A: On target machine</h2>
 <ol>
   <li>Run <code>sudo su </code> (to gain root privileges) (this is a pre-defined step for the room, not always guaranteed you will easily gain root on target)</li>
